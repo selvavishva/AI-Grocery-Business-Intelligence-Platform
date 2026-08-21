@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "local_1786019303178_bs0cj",
+    "name": "Aasirvad",
+    "category": "Rice & Grains",
+    "brand": "Aasirvad",
+    "sku": "SKU-707",
+    "purchasePrice": 410,
+    "sellingPrice": 430,
+    "mrp": 450,
+    "currentStock": 20,
+    "unit": "Pkt",
+    "supplier": "Guru",
+    "expiryDate": "2026-08-06",
+    "createdAt": "2026-08-06T12:28:23.178Z",
+    "updatedAt": "2026-08-06T12:28:23.178Z"
+  },
+  {
+    "_id": "local_1786019212250_vtew9",
+    "name": "Aashirvaad Atta - 10kg",
+    "category": "Rice & Grains",
+    "brand": "Aashirvaad",
+    "sku": "SKU-ATTA-AAS-10K",
+    "purchasePrice": 410,
+    "sellingPrice": 460,
+    "mrp": 520,
+    "currentStock": 15,
+    "unit": "Bag",
+    "supplier": "ITC Wholesale India",
+    "expiryDate": "2027-02-28",
+    "createdAt": "2026-08-06T12:26:52.250Z",
+    "updatedAt": "2026-08-06T12:26:52.250Z"
+  }
+]

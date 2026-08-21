@@ -1,0 +1,49 @@
+[
+  {
+    "_id": "local_1786019846917_y86li",
+    "name": "n cm dacd",
+    "category": "Rice & Grains",
+    "brand": "csacdcdc",
+    "sku": "SKU-869",
+    "purchasePrice": 400,
+    "sellingPrice": 100,
+    "mrp": 400,
+    "currentStock": 20,
+    "unit": "Pcs",
+    "supplier": "j,sncdvn,d",
+    "expiryDate": "2026-10-14",
+    "createdAt": "2026-08-06T12:37:26.917Z",
+    "updatedAt": "2026-08-06T12:37:26.917Z"
+  },
+  {
+    "_id": "local_1786019797031_9w3x8",
+    "name": "Aashirvaad Atta - 10kg",
+    "category": "Rice & Grains",
+    "brand": "Aashirvaad",
+    "sku": "SKU-ATTA-AAS-10K",
+    "purchasePrice": 410,
+    "sellingPrice": 460,
+    "currentStock": 1,
+    "unit": "Bag",
+    "supplier": "ITC Wholesale India",
+    "expiryDate": "2027-02-28",
+    "createdAt": "2026-08-06T12:36:37.032Z",
+    "updatedAt": "2026-08-06T12:36:37.032Z"
+  },
+  {
+    "_id": "local_1786019710898_9ciw8",
+    "name": "Mutton masala",
+    "category": "Spices & Masalas",
+    "brand": "Aachi",
+    "sku": "SKU-864",
+    "purchasePrice": 14,
+    "sellingPrice": 20,
+    "mrp": 30,
+    "currentStock": 25,
+    "unit": "Pouch",
+    "supplier": "Kummar",
+    "expiryDate": "2029-01-12",
+    "createdAt": "2026-08-06T12:35:10.898Z",
+    "updatedAt": "2026-08-06T12:35:10.898Z"
+  }
+]

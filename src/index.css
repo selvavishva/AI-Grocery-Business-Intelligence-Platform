@@ -1,0 +1,172 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+  }
+}
+
+/* Commercial ERP Component Utility Classes */
+.erp-card {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+}
+
+.dark .erp-card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  color: #f8fafc;
+}
+
+.erp-input {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 13px;
+  color: #0f172a;
+  transition: border-color 0.15s ease-in-out;
+}
+
+.erp-input:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.15);
+}
+
+.dark .erp-input {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+.erp-button-primary {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.erp-button-primary:hover {
+  background-color: #1e40af;
+}
+
+.erp-button-success {
+  background-color: #15803d;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.erp-button-success:hover {
+  background-color: #166534;
+}
+
+/* High-Density Data Tables (Tally & Vyapar Style) */
+.erp-table-container {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.dark .erp-table-container {
+  border-color: #334155;
+  background-color: #1e293b;
+}
+
+.erp-table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.erp-table th {
+  background-color: #f1f5f9;
+  color: #334155;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.03em;
+  padding: 10px 12px;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.dark .erp-table th {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  border-bottom-color: #334155;
+}
+
+.erp-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #1e293b;
+}
+
+.dark .erp-table td {
+  border-bottom-color: #334155;
+  color: #e2e8f0;
+}
+
+.erp-table tr:hover {
+  background-color: #f8fafc;
+}
+
+.dark .erp-table tr:hover {
+  background-color: #0f172a;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Thermal Printer Styling for Indian Kirana Receipt */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #thermal-receipt, #thermal-receipt * {
+    visibility: visible;
+  }
+  #thermal-receipt {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 80mm;
+    margin: 0;
+    padding: 8px;
+    font-size: 11px;
+    font-family: 'Courier New', monospace;
+    color: #000;
+    background: #fff;
+  }
+}
